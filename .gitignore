@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+dist/
+.env
+.env.local
+.env.production
+.env.*.local
+data/
+coverage/
+*.log
+*.tsbuildinfo
+.DS_Store
+tmp/
+

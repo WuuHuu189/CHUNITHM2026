@@ -1,0 +1,15 @@
+node_modules
+dist
+.npm-cache
+.git
+.gitignore
+.env
+.env.*
+data
+tmp
+coverage
+*.log
+prompt.md
+README.md
+tests
+
